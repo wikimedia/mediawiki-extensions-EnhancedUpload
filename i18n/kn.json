@@ -4,5 +4,8 @@
 			"Srf123"
 		]
 	},
-	"enhancedupload-details-namespace-label": "ನಾಮವರ್ಗ"
+	"enhancedupload-details-namespace-label": "ನಾಮವರ್ಗ",
+	"enhancedupload-attachments-media-dialog-cancel-title": "ರದ್ದುಮಾಡಿ",
+	"enhancedupload-upload-media-dialog-cancel-title": "ರದ್ದುಮಾಡಿ",
+	"enhancedupload-attachments-media-dialog-details-cancel": "ರದ್ದುಮಾಡಿ"
 }
