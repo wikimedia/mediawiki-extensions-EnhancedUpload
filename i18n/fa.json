@@ -71,5 +71,6 @@
 	"enhancedupload-upload-error-duplicate": "پرونده‌ای مشابه این پرونده ($1) پیش از این حذف شده است.",
 	"enhancedupload-toggle-details-button-hide-label": "نهفتن جزئیات",
 	"enhancedupload-toggle-details-button-show-label": "نمایش جزئیات",
-	"enhancedupload-reset-button-label": "بازنشانی"
+	"enhancedupload-reset-button-label": "بازنشانی",
+	"enhancedupload-ve-attachmentinspector-prefix-label": "پیشوند پرونده"
 }
